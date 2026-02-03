@@ -1,0 +1,1 @@
+pra start o backend === node server.js 
